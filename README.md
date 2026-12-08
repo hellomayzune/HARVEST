@@ -6,18 +6,33 @@
 <a href="https://www.linkedin.com/in/mayzune/"><strong>LinkedIn</strong></a> •
 </p>
 
+> ℹ️ Using computer models of 14 English housing archetypes, HARVEST shows that insulation and draught-proofing substantially cut heating demand and, when windows are opened as rooms warm up, reduce overheating in many rooms. However, without planned fresh-air provision, homes become stuffier, and future cooling and ventilation needs add to energy demand.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hellomayzune/HARVEST/main/harvest-infographic.png"
+       alt="HARVEST project infographic"
+       width="900">
+</p>
+
 # 🏠 HARVEST: Housing Archetypes for Retrofit, Ventilation, Energy, Simulation and Thermal Comfort
 
 This repository contains the Jupyter notebooks used to produce the results, figures and tables of a study of fabric and system retrofits, future overheating, ventilation adequacy, and residual cooling and ventilation energy across 14 English housing archetypes (Sheffield, 2030 and 2050 weather). The data files in `data/` are not included in the repository; they are available from the corresponding author on reasonable request (see [Data](#-data)).
 
+- *Article title*: Fabric retrofit of English housing archetypes reduces heat demand and TM59 overheating failures but increases ventilation risk
 - *Authors*: May Zune, Hadi Arbabi and Danielle Densley Tingley, University of Sheffield
+- *Published via*: [Scientific Reports (Springer Nature)](https://doi.org/10.1038/s41598-026-83296-7)
 - *Notebook author*: May Zune
 - *Acknowledgements*: This work was supported by Research England through the South Yorkshire Sustainability Centre. D.D.T. and H.A. also acknowledge support from the Engineering and Physical Sciences Research Council (EPSRC) through the BuildZero research programme [EP/Y530578/1].
 - *Project website*: [South Yorkshire Sustainability Centre](https://www.sysustainabilitycentre.org)
+- *Blog post*: [Warmer homes, stuffier rooms? Planning retrofit for a hotter future](https://mayzune.com/2026/12/08/warmer-homes-stuffier-rooms-planning-retrofit-for-a-hotter-future/)
 - 📬 *Contact*: Please open an issue or use the links above.
 - ©️ *Licence*: MIT
 - 📋 *Data documentation*: [DATASHEET.md](DATASHEET.md)
-- 🗄️ *Archived version*: Zenodo, DOI: [to be added]
+- 🧮 *Methods and algorithms*: [ALGORITHMS.md](ALGORITHMS.md)
+- 🗄️ *Archived version*: [Zenodo](https://doi.org/10.5281/zenodo.24245925)
+- 🗓️ Date created: 21 September 2026
+- 🔄 Date updated: 8 December 2026
+
 
 📖 Contents
 
@@ -55,7 +70,8 @@ HARVEST/
 ├── CITATION.cff
 ├── LICENSE
 ├── README.md
-└── DATASHEET.md
+├── DATASHEET.md
+└── ALGORITHMS.md
 ```
 
 [Back to top](#-harvest-housing-archetypes-for-retrofit-ventilation-energy-simulation-and-thermal-comfort)

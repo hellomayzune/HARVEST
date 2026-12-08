@@ -8,7 +8,7 @@
 
 # 📋 Datasheet — HARVEST
 
-This datasheet describes the data used by the HARVEST notebooks (see [README.md](README.md)). It follows the framework proposed by Gebru, T., Morgenstern, J., Vecchione, B., Wortman Vaughan, J., Wallach, H., Daumé, H. and Crawford, K. (2021), “Datasheets for datasets”, *Communications of the ACM*, 64(12), pp. 86–92.
+This datasheet describes the data used by the HARVEST notebooks (see [README.md](README.md); the methods are summarised in [ALGORITHMS.md](ALGORITHMS.md)). It follows the framework proposed by Gebru, T., Morgenstern, J., Vecchione, B., Wortman Vaughan, J., Wallach, H., Daumé, H. and Crawford, K. (2021), “Datasheets for datasets”, *Communications of the ACM*, 64(12), pp. 86–92.
 
 - *Authors*: May Zune, Hadi Arbabi and Danielle Densley Tingley, School of Mechanical, Aerospace and Civil Engineering, University of Sheffield
 - ©️ *Licence*: MIT
